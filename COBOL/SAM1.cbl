@@ -120,6 +120,7 @@
         05 START-CUST-ID         PIC 9(5) VALUE 0.
         05 MAX-CUST-ID           PIC 9(5) VALUE 0.
         05 SAM2                  PIC X(8) VALUE 'SAM2'.
+        05 PANKAJ                PIC X(01) VALUE 'PANKAJ CODE'.
       *
       * some additional comments
       * some more additional comments
